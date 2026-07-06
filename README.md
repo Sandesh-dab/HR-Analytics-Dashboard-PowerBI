@@ -35,3 +35,6 @@ Excel / CSV
 - Analyze salary and workforce distribution
 - Track employee demographics
 - Support data-driven HR decision-making
+
+      screen shot
+  https://github.com/Sandesh-dab/HR-Analytics-Dashboard-PowerBI/blob/main/hr%20ANALYTICS.jpg
